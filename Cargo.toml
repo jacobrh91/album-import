@@ -1,0 +1,14 @@
+[package]
+name = "album-import"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Copy a single Photos album from a USB-connected iPhone to your Mac"
+repository = "https://github.com/jacobrh91/album-import"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+idevice = { version = "0.1.68", features = ["usbmuxd", "afc"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+tokio = { version = "1.47", features = ["full"] }
